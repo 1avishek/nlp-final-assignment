@@ -1,0 +1,6 @@
+openai
+gradio
+requests
+torch
+transformers
+ollama
